@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111515"/>
+      <stop offset="100%" stop-color="#15332f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="120" y="90" width="960" height="620" rx="34" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.10)"/>
+  <circle cx="360" cy="270" r="120" fill="rgba(194,255,233,0.12)"/>
+  <rect x="260" y="210" width="200" height="130" rx="28" fill="#d8fff2"/>
+  <path d="M300 370h160l36 40v-40h84c22 0 40-18 40-40V210c0-22-18-40-40-40H300c-22 0-40 18-40 40v120c0 22 18 40 40 40Z" fill="rgba(255,255,255,0.06)"/>
+  <rect x="640" y="180" width="270" height="110" rx="22" fill="rgba(255,255,255,0.07)"/>
+  <rect x="680" y="330" width="230" height="110" rx="22" fill="rgba(194,255,233,0.10)"/>
+  <rect x="640" y="480" width="270" height="110" rx="22" fill="rgba(255,255,255,0.06)"/>
+  <path d="M460 275h170" stroke="rgba(255,255,255,0.18)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M910 385h80" stroke="rgba(255,255,255,0.18)" stroke-width="6" stroke-linecap="round"/>
+</svg>

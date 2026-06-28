@@ -1,6 +1,9 @@
-import fawnixImage from '../assets/projects/fawnix.webp'
-import iotPlatformImage from '../assets/projects/iot-platform.jpg'
-import aiMomImage from '../assets/projects/ai-mom.jpg'
+import phoenixImage from '../assets/projects/phoenix-plastowares.svg'
+import danceSchoolImage from '../assets/projects/dance-school.svg'
+import eventManagementImage from '../assets/projects/event-management.svg'
+import fawnixAttendanceImage from '../assets/projects/fawnix-attendance.svg'
+import crmMetaWhatsappImage from '../assets/projects/crm-meta-whatsapp.svg'
+import aiMomImage from '../assets/projects/ai-mom-illustration.svg'
 import type { Project } from '../types/project'
 
 export const projects: Project[] = [
@@ -11,7 +14,7 @@ export const projects: Project[] = [
     stack: ['React', 'TypeScript', 'Catalog', 'UI'],
     impact:
       'Built to make product discovery easier and give the brand a cleaner digital presence.',
-    image: fawnixImage,
+    image: phoenixImage,
   },
   {
     title: 'Dance School Booking System',
@@ -20,7 +23,7 @@ export const projects: Project[] = [
     stack: ['React', 'Spring Boot', 'Booking', 'PostgreSQL'],
     impact:
       'Reduced manual scheduling work and made enrollment easier for both staff and students.',
-    image: iotPlatformImage,
+    image: danceSchoolImage,
   },
   {
     title: 'Event Management Web Application',
@@ -29,7 +32,7 @@ export const projects: Project[] = [
     stack: ['React', 'TypeScript', 'Management', 'Web App'],
     impact:
       'Centralized event operations into one more organized execution flow.',
-    image: aiMomImage,
+    image: eventManagementImage,
   },
   {
     title: 'Fawnix Attendance System',
@@ -38,7 +41,7 @@ export const projects: Project[] = [
     stack: ['React', 'Spring Boot', 'Attendance', 'PostgreSQL'],
     impact:
       'Improved attendance accuracy and gave teams more reliable operational reporting.',
-    image: fawnixImage,
+    image: fawnixAttendanceImage,
   },
   {
     title: 'CRM with Meta and WhatsApp Integration',
@@ -47,7 +50,7 @@ export const projects: Project[] = [
     stack: ['CRM', 'Meta', 'WhatsApp', 'Automation'],
     impact:
       'Streamlined lead handling and connected messaging channels directly into the sales workflow.',
-    image: iotPlatformImage,
+    image: crmMetaWhatsappImage,
   },
   {
     title: 'AI-Based MOM',

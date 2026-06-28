@@ -8,7 +8,6 @@ export function HeroSection() {
           <span className="dot" />
           Available for work
         </span>
-        <span>Hyderabad, IN</span>
       </div>
 
       <div className="hero-counter">001 - PORTFOLIO</div>
